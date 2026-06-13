@@ -1,5 +1,5 @@
 class UsersController < ApplicationController
   def index
-    render json: "You've done it!", status: :ok
+    @users = "You've done it!"
   end
 end
